@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>金铲铲 S19 合奏秘配阵器</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body { background:#0c1322; color:#e8ecf4; font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif; padding:14px 12px 40px; max-width:760px; margin:0 auto; }
+  h1 { font-size:19px; text-align:center; color:#f3d27a; letter-spacing:1px; }
+  .sub { text-align:center; color:#9fb0cc; font-size:12.5px; margin:6px 0 14px; line-height:1.6; }
+  .card { background:#131e33; border:1px solid #26365a; border-radius:12px; padding:12px; margin-bottom:12px; }
+  .card h2 { font-size:14px; color:#f3d27a; margin-bottom:8px; }
+  .row { display:flex; gap:8px; }
+  input[type=text] { flex:1; background:#0c1322; border:1px solid #33477a; border-radius:8px; color:#fff; padding:10px; font-size:14px; min-width:0; }
+  button { background:#2b4a8a; color:#fff; border:0; border-radius:8px; padding:10px 14px; font-size:14px; cursor:pointer; }
+  button.gold { background:linear-gradient(180deg,#e8b64c,#c98f1f); color:#231a04; font-weight:700; width:100%; font-size:16px; padding:13px; }
+  button.ghost { background:#1a2745; color:#c8d4ec; }
+  .cost-label { font-size:12px; color:#8fa3c8; margin:10px 0 6px; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; }
+  .chip { border:1.5px solid #33477a; background:#16233f; color:#dbe4f5; border-radius:8px; padding:6px 10px; font-size:13px; cursor:pointer; user-select:none; }
+  .chip.sel { background:#3d2f05; border-color:#e8b64c; color:#ffd968; font-weight:700; }
+  .chip .c { font-size:10px; opacity:.75; margin-right:3px; }
+  .selbar { display:flex; align-items:center; gap:8px; margin:12px 0; flex-wrap:wrap; }
+  .selbar .n { color:#ffd968; font-weight:700; }
+  .warn { color:#ff9d7a; font-size:12.5px; margin-top:8px; line-height:1.6; }
+  .core3 { font-size:15px; line-height:1.7; }
+  .core3 b { color:#ffd968; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(104px,1fr)); gap:8px; margin:8px 0; }
+  .unit { background:#0e1830; border:1.5px solid #2c3f6e; border-radius:10px; padding:8px; position:relative; }
+  .unit.ens { border-color:#b98a1e; background:#241b04; }
+  .unit .nm { font-size:14.5px; font-weight:700; }
+  .unit .cost { position:absolute; top:6px; right:8px; font-size:11px; font-weight:700; }
+  .unit .tr { font-size:11px; color:#9fb0cc; line-height:1.5; margin-top:2px; }
+  .unit .role { display:inline-block; margin-top:5px; font-size:10.5px; background:#22345e; color:#bcd0f5; border-radius:5px; padding:2px 6px; }
+  .unit .tag { display:inline-block; margin-top:5px; margin-left:4px; font-size:10.5px; border-radius:5px; padding:2px 6px; background:#134e2e; color:#8fe6ae; }
+  .unit .tag.drop { background:#5e2222; color:#f5bcbc; }
+  .c1{color:#aeb8c4}.c2{color:#5fd35f}.c3{color:#4fa8e0}.c4{color:#c07fe8}.c5{color:#f0b93c}.c7{color:#ff7a59}
+  .traits { font-size:12.5px; line-height:1.9; color:#c8d4ec; }
+  .traits b { color:#ffd968; }
+  .tips { font-size:13px; line-height:1.8; color:#d7e2f5; background:#0e1830; border-radius:8px; padding:9px 11px; margin-top:8px; }
+  .diff { font-size:12.5px; color:#9fb0cc; line-height:1.7; }
+  .diff b { color:#8fe6ae; } .diff s { color:#e88a8a; text-decoration:none; }
+  .sec-title { font-size:15px; color:#f3d27a; margin:16px 0 4px; }
+  .sec-sub { font-size:12px; color:#8fa3c8; margin-bottom:6px; line-height:1.6; }
+  .ok { color:#8fe6ae; font-weight:700; }
+  .hidden { display:none; }
+  textarea { width:100%; height:180px; background:#0c1322; color:#dbe4f5; border:1px solid #33477a; border-radius:8px; padding:10px; font-size:12.5px; margin-top:8px; }
+  .foot { text-align:center; color:#5f7195; font-size:11px; margin-top:18px; line-height:1.7; }
+
+.codebox{margin-top:10px;background:#0a1a33;border:1px dashed #ffd96866;border-radius:8px;padding:8px 10px;cursor:pointer;word-break:break-all}
+.codelabel{display:block;font-size:11px;color:#ffd968;margin-bottom:3px}
+.codeval{font-family:monospace;font-size:12px;color:#cfe0ff}
+</style>
+</head>
+<body>
+<h1>金铲铲 S19 棱彩音乐盛典</h1>
+<div class="sub">合奏 → 史密奇 → 娑娜 秘配阵器<br>点选本局合奏池 3~6 张（少选也行，自动反查整组）· 离线计算</div>
+
+<div class="card">
+  <h2>快速输入（支持外号/简称，如：卡特,狗头,琴女）</h2>
+  <div class="row">
+    <input type="text" id="quick" placeholder="输入名字，逗号隔开">
+    <button id="quickAdd">添加</button>
+  </div>
+  <div id="groups"></div>
+  <div class="selbar">
+    <span>已选 <span class="n" id="selCount">0</span>/6</span>
+    <span id="selNames" style="font-size:13px;color:#c8d4ec"></span>
+    <span style="flex:1"></span>
+    <button class="ghost" id="sampleBtn">样例</button>
+    <button class="ghost" id="clearBtn">清空</button>
+  </div>
+  <button class="gold" id="goBtn">✦ 开始解析配阵</button>
+  <div class="warn" id="warn"></div>
+</div>
+
+<div id="result" class="hidden">
+  <div class="card"><h2>智能选牌结论</h2><div class="core3" id="core3"></div><div class="diff" id="groupInfo"></div></div>
+  <div id="sections"></div>
+  <button class="gold" id="copyBtn" style="margin-top:14px">复制整阵容文本</button>
+  <textarea id="copyBox" class="hidden" readonly></textarea>
+</div>
+
+<div class="foot">数据版本 19.1 · K/DA 按 1 星保守验算，实战只会更容易达标<br>阵容仅供参考，站位/装备/海克斯请结合对局临场判断</div>
+
+<script src="data.js"></script>
+<script src="solver.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+=====APPJS=====

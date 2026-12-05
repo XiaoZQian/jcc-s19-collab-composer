@@ -1,0 +1,2925 @@
+{
+ "meta": {
+  "season": "S19 棱彩音乐盛典",
+  "patch": "19.1",
+  "sources": [
+   "jcc.datatft.com (via sereinibex/jcc-s19-unlock-helper data sync)",
+   "腾讯官方金铲铲资料站 chess.js/job.js (via cheer0111/smeech-unlock-planner README)",
+   "Mobalytics/TFTClimb 合奏40组名单核对"
+  ]
+ },
+ "units": [
+  {
+   "id": "Elise",
+   "name": "伊莉丝",
+   "cost": 1,
+   "traits": [
+    "离子火花",
+    "主唱"
+   ],
+   "aliases": [
+    "蜘蛛",
+    "Elise",
+    "蜘蛛女皇",
+    "yilisi"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "3fd",
+   "chessId": 919060
+  },
+  {
+   "id": "Zoe",
+   "name": "佐伊",
+   "cost": 1,
+   "traits": [
+    "海之歌",
+    "法师"
+   ],
+   "aliases": [
+    "Zoe",
+    "暮光星灵",
+    "zuoyi"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "445",
+   "chessId": 919142
+  },
+  {
+   "id": "Kennen",
+   "name": "凯南",
+   "cost": 1,
+   "traits": [
+    "真实伤害",
+    "护卫"
+   ],
+   "aliases": [
+    "电耗子",
+    "Kennen",
+    "狂暴之心",
+    "kainan"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "40f",
+   "chessId": 919085
+  },
+  {
+   "id": "Kayn",
+   "name": "凯隐",
+   "cost": 1,
+   "traits": [
+    "心之钢",
+    "舞者"
+   ],
+   "aliases": [
+    "凯影",
+    "Kayn",
+    "影流之镰",
+    "kaiyin"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "40e",
+   "chessId": 919141
+  },
+  {
+   "id": "Katarina",
+   "name": "卡特琳娜",
+   "cost": 1,
+   "traits": [
+    "古典乐",
+    "舞者"
+   ],
+   "aliases": [
+    "卡特",
+    "Katarina",
+    "不祥之刃",
+    "katelinnuo"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "40c",
+   "chessId": 919055
+  },
+  {
+   "id": "Ziggs",
+   "name": "吉格斯",
+   "cost": 1,
+   "traits": [
+    "高能流行",
+    "迅击鼓手",
+    "法师"
+   ],
+   "aliases": [
+    "炸弹人",
+    "Ziggs",
+    "爆破鬼才",
+    "jigesi"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "444",
+   "chessId": 919115
+  },
+  {
+   "id": "Taric",
+   "name": "塔里克",
+   "cost": 1,
+   "traits": [
+    "海之歌",
+    "主宰"
+   ],
+   "aliases": [
+    "宝石",
+    "Taric",
+    "瓦洛兰之盾",
+    "talike"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "430",
+   "chessId": 919044
+  },
+  {
+   "id": "Olaf",
+   "name": "奥拉夫",
+   "cost": 1,
+   "traits": [
+    "五杀乐队",
+    "摇滚恶魔",
+    "主宰"
+   ],
+   "aliases": [
+    "拉夫",
+    "Olaf",
+    "狂战士",
+    "aolafu"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "447",
+   "chessId": 919002
+  },
+  {
+   "id": "Neeko",
+   "name": "妮蔻",
+   "cost": 1,
+   "traits": [
+    "K/DA",
+    "天才",
+    "安可"
+   ],
+   "aliases": [
+    "Neeko",
+    "万花通灵",
+    "nikou"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "41c",
+   "chessId": 919518
+  },
+  {
+   "id": "Sett",
+   "name": "瑟提",
+   "cost": 1,
+   "traits": [
+    "心之钢",
+    "主唱"
+   ],
+   "aliases": [
+    "腕豪",
+    "万豪",
+    "劲夫",
+    "Sett",
+    "seti"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "428",
+   "chessId": 919875
+  },
+  {
+   "id": "Gnar",
+   "name": "纳尔",
+   "cost": 1,
+   "traits": [
+    "五杀乐队",
+    "花式射手"
+   ],
+   "aliases": [
+    "Gnar",
+    "迷失之牙",
+    "naer"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "402",
+   "chessId": 919150
+  },
+  {
+   "id": "Yunara",
+   "name": "芸阿娜",
+   "cost": 1,
+   "traits": [
+    "离子火花",
+    "迅击鼓手"
+   ],
+   "aliases": [
+    "Yunara",
+    "不破之誓",
+    "yunanna"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "440",
+   "chessId": 919804
+  },
+  {
+   "id": "Lillia",
+   "name": "莉莉娅",
+   "cost": 1,
+   "traits": [
+    "K/DA",
+    "护卫"
+   ],
+   "aliases": [
+    "小鹿",
+    "Lillia",
+    "含羞蓓蕾",
+    "liliya"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "413",
+   "chessId": 919876
+  },
+  {
+   "id": "Varus",
+   "name": "韦鲁斯",
+   "cost": 1,
+   "traits": [
+    "摇滚恶魔",
+    "安可"
+   ],
+   "aliases": [
+    "维鲁斯",
+    "Varus",
+    "惩戒之箭",
+    "weilusi"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "436",
+   "chessId": 919110
+  },
+  {
+   "id": "Ezreal",
+   "name": "伊泽瑞尔",
+   "cost": 2,
+   "traits": [
+    "心之钢",
+    "安可"
+   ],
+   "aliases": [
+    "伊泽",
+    "EZ",
+    "Ezreal",
+    "探险家",
+    "yizeruier"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "3ff",
+   "chessId": 919081
+  },
+  {
+   "id": "Illaoi",
+   "name": "俄洛伊",
+   "cost": 2,
+   "traits": [
+    "大触打击乐",
+    "主唱"
+   ],
+   "aliases": [
+    "章鱼妈",
+    "触手妈",
+    "Illaoi",
+    "海兽祭司",
+    "eluoyi"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "405",
+   "chessId": 919420
+  },
+  {
+   "id": "Nasus",
+   "name": "内瑟斯",
+   "cost": 2,
+   "traits": [
+    "古典乐",
+    "护卫"
+   ],
+   "aliases": [
+    "狗头",
+    "Nasus",
+    "沙漠死神",
+    "neisesi"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "44a",
+   "chessId": 919075
+  },
+  {
+   "id": "Karthus",
+   "name": "卡尔萨斯",
+   "cost": 2,
+   "traits": [
+    "五杀乐队",
+    "法师"
+   ],
+   "aliases": [
+    "死歌",
+    "Karthus",
+    "死亡颂唱者",
+    "kaersasi"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "40b",
+   "chessId": 919030
+  },
+  {
+   "id": "Camille",
+   "name": "卡蜜尔",
+   "cost": 2,
+   "traits": [
+    "摇滚恶魔",
+    "舞者"
+   ],
+   "aliases": [
+    "剪刀脚",
+    "青钢影",
+    "Camille",
+    "kamier"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "3f8",
+   "chessId": 919164
+  },
+  {
+   "id": "Lucian",
+   "name": "卢锡安",
+   "cost": 2,
+   "traits": [
+    "爵士乐",
+    "音乐制作人",
+    "安可"
+   ],
+   "aliases": [
+    "卢娜",
+    "奥巴马",
+    "Lucian",
+    "圣枪游侠",
+    "luxian"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "415",
+   "chessId": 919236
+  },
+  {
+   "id": "Gragas",
+   "name": "古拉加斯",
+   "cost": 2,
+   "traits": [
+    "K/DA",
+    "主宰"
+   ],
+   "aliases": [
+    "酒桶",
+    "Gragas",
+    "gulajiasi"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "403",
+   "chessId": 919079
+  },
+  {
+   "id": "Qiyana",
+   "name": "奇亚娜",
+   "cost": 2,
+   "traits": [
+    "真实伤害",
+    "非主流"
+   ],
+   "aliases": [
+    "琪亚娜",
+    "Qiyana",
+    "元素女皇",
+    "qiyanuo"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "421",
+   "chessId": 919246
+  },
+  {
+   "id": "Annie",
+   "name": "安妮",
+   "cost": 2,
+   "traits": [
+    "离子火花",
+    "法师",
+    "主宰"
+   ],
+   "aliases": [
+    "火女",
+    "Annie",
+    "黑暗之女",
+    "anni"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "3f0",
+   "chessId": 919001
+  },
+  {
+   "id": "Tristana",
+   "name": "崔丝塔娜",
+   "cost": 2,
+   "traits": [
+    "高能流行",
+    "音乐制作人"
+   ],
+   "aliases": [
+    "小炮",
+    "Tristana",
+    "麦林炮手",
+    "cuisitanuo"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "在激活【高能流行】的情况下达成5次击杀。",
+   "slots": 1,
+   "tftCode": "434",
+   "chessId": 919018
+  },
+  {
+   "id": "Lux",
+   "name": "拉克丝",
+   "cost": 2,
+   "traits": [
+    "离子火花",
+    "天才"
+   ],
+   "aliases": [
+    "光辉",
+    "Lux",
+    "光辉女郎",
+    "lakesi"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "417",
+   "chessId": 919099
+  },
+  {
+   "id": "RenataGlasc",
+   "name": "烈娜塔·戈拉斯克",
+   "cost": 2,
+   "traits": [
+    "古典乐",
+    "编舞师"
+   ],
+   "aliases": [
+    "烈娜塔",
+    "烈娜塔戈拉斯克",
+    "Renata",
+    "炼金男爵",
+    "lienatagelasike",
+    "Renata Glasc"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "423",
+   "chessId": 919888
+  },
+  {
+   "id": "Lulu",
+   "name": "璐璐",
+   "cost": 2,
+   "traits": [
+    "高能流行",
+    "编舞师"
+   ],
+   "aliases": [
+    "Lulu",
+    "仙灵女巫",
+    "lulu"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "使你的【高能流行】弈子在该羁绊激活时施放10次技能。",
+   "slots": 1,
+   "tftCode": "416",
+   "chessId": 919117
+  },
+  {
+   "id": "Ashe",
+   "name": "艾希",
+   "cost": 2,
+   "traits": [
+    "海之歌",
+    "迅击鼓手"
+   ],
+   "aliases": [
+    "寒冰",
+    "Ashe",
+    "寒冰射手",
+    "aixi"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "1个【海之歌】弈子携带着2件装备。",
+   "slots": 1,
+   "tftCode": "3f2",
+   "chessId": 919022
+  },
+  {
+   "id": "Samira",
+   "name": "莎弥拉",
+   "cost": 2,
+   "traits": [
+    "古典乐",
+    "非主流",
+    "花式射手"
+   ],
+   "aliases": [
+    "萨米拉",
+    "Samira",
+    "沙漠玫瑰",
+    "suomila"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "2件装备配备在1个【古典乐】、【非主流】或【花式射手】弈子身上。",
+   "slots": 1,
+   "tftCode": "425",
+   "chessId": 919360
+  },
+  {
+   "id": "Seraphine",
+   "name": "萨勒芬妮",
+   "cost": 2,
+   "traits": [
+    "独立音乐人"
+   ],
+   "aliases": [
+    "芬妮",
+    "歌姬",
+    "Seraphine",
+    "酸辣粉",
+    "星籁歌姬",
+    "salefenni"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "在第2阶段选秀前刷新4次。",
+   "slots": 1,
+   "tftCode": "427",
+   "chessId": 919147
+  },
+  {
+   "id": "Jax",
+   "name": "贾克斯",
+   "cost": 2,
+   "traits": [
+    "电子舞曲",
+    "迅击鼓手",
+    "护卫"
+   ],
+   "aliases": [
+    "武器",
+    "Jax",
+    "武器大师",
+    "jiakesi"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "407",
+   "chessId": 919024
+  },
+  {
+   "id": "Renekton",
+   "name": "雷克顿",
+   "cost": 2,
+   "traits": [
+    "海之歌",
+    "主唱"
+   ],
+   "aliases": [
+    "鳄鱼",
+    "Renekton",
+    "荒漠屠夫",
+    "leikedun"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "424",
+   "chessId": 919058
+  },
+  {
+   "id": "Evelynn",
+   "name": "伊芙琳",
+   "cost": 3,
+   "traits": [
+    "K/DA",
+    "非主流"
+   ],
+   "aliases": [
+    "寡妇",
+    "Evelynn",
+    "痛苦之拥",
+    "yifulin"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "3个不同的【K/DA】或【非主流】弈子。",
+   "slots": 1,
+   "tftCode": "3fe",
+   "chessId": 919028
+  },
+  {
+   "id": "Viego",
+   "name": "佛耶戈",
+   "cost": 3,
+   "traits": [
+    "五杀乐队",
+    "编舞师",
+    "舞者"
+   ],
+   "aliases": [
+    "破败王",
+    "佛爷",
+    "Viego",
+    "破败之王",
+    "foyege"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "439",
+   "chessId": 919234
+  },
+  {
+   "id": "KaiSa",
+   "name": "卡莎",
+   "cost": 3,
+   "traits": [
+    "K/DA",
+    "花式射手"
+   ],
+   "aliases": [
+    "Kaisa",
+    "虚空之女",
+    "kasa",
+    "Kai'Sa"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "40a",
+   "chessId": 919145
+  },
+  {
+   "id": "KSante",
+   "name": "奎桑提",
+   "cost": 3,
+   "traits": [
+    "心之钢",
+    "护卫"
+   ],
+   "aliases": [
+    "KSante",
+    "纳祖芒荣耀",
+    "kuisangti",
+    "K'Sante"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "411",
+   "chessId": 919897
+  },
+  {
+   "id": "Bard",
+   "name": "巴德",
+   "cost": 3,
+   "traits": [
+    "爵士乐",
+    "迅击鼓手"
+   ],
+   "aliases": [
+    "Bard",
+    "星界游神",
+    "bade"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "3f4",
+   "chessId": 919432
+  },
+  {
+   "id": "Braum",
+   "name": "布隆",
+   "cost": 3,
+   "traits": [
+    "大触打击乐",
+    "主宰"
+   ],
+   "aliases": [
+    "Braum",
+    "弗雷尔卓德之心",
+    "bulong"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "3f6",
+   "chessId": 919201
+  },
+  {
+   "id": "Draven",
+   "name": "德莱文",
+   "cost": 3,
+   "traits": [
+    "大触打击乐",
+    "花式射手"
+   ],
+   "aliases": [
+    "德子",
+    "Draven",
+    "荣耀行刑官",
+    "delaiwen"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "3fa",
+   "chessId": 919119
+  },
+  {
+   "id": "Tibbers",
+   "name": "提伯斯",
+   "cost": 3,
+   "traits": [
+    "离子火花",
+    "护卫"
+   ],
+   "aliases": [
+    "安妮的熊",
+    "熊",
+    "tibosi",
+    "Tibbers"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "2星【安妮】携带着1件装备。",
+   "slots": 1,
+   "tftCode": "433",
+   "chessId": 919986
+  },
+  {
+   "id": "Swain",
+   "name": "斯维因",
+   "cost": 3,
+   "traits": [
+    "摇滚恶魔",
+    "法师",
+    "主唱"
+   ],
+   "aliases": [
+    "乌鸦",
+    "Swain",
+    "诺克萨斯统领",
+    "siweiyin"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "42d",
+   "chessId": 919050
+  },
+  {
+   "id": "Malzahar",
+   "name": "玛尔扎哈",
+   "cost": 3,
+   "traits": [
+    "天才",
+    "作曲家"
+   ],
+   "aliases": [
+    "蚂蚱",
+    "Malzahar",
+    "虚空先知",
+    "maerzaha"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "418",
+   "chessId": 919090
+  },
+  {
+   "id": "Ekko",
+   "name": "艾克",
+   "cost": 3,
+   "traits": [
+    "真实伤害",
+    "天才",
+    "主宰"
+   ],
+   "aliases": [
+    "Ekko",
+    "时间刺客",
+    "aike"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "3fc",
+   "chessId": 919245
+  },
+  {
+   "id": "Briar",
+   "name": "贝蕾亚",
+   "cost": 3,
+   "traits": [
+    "离子火花",
+    "舞者"
+   ],
+   "aliases": [
+    "玉足",
+    "Briar",
+    "狂厄蔷薇",
+    "beileiya"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "3f7",
+   "chessId": 919233
+  },
+  {
+   "id": "Senna",
+   "name": "赛娜",
+   "cost": 3,
+   "traits": [
+    "真实伤害",
+    "音乐制作人"
+   ],
+   "aliases": [
+    "卢娜",
+    "塞纳",
+    "Senna",
+    "涤魂圣枪",
+    "sainuo"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "426",
+   "chessId": 919235
+  },
+  {
+   "id": "Syndra",
+   "name": "辛德拉",
+   "cost": 3,
+   "traits": [
+    "海之歌",
+    "编舞师"
+   ],
+   "aliases": [
+    "球女",
+    "Syndra",
+    "暗黑元首",
+    "xindela"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "42e",
+   "chessId": 919134
+  },
+  {
+   "id": "Amumu",
+   "name": "阿木木",
+   "cost": 3,
+   "traits": [
+    "EMO"
+   ],
+   "aliases": [
+    "木木",
+    "Amumu",
+    "殇之木乃伊",
+    "amumu"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "3ef",
+   "chessId": 919032
+  },
+  {
+   "id": "Shyvana",
+   "name": "希瓦娜",
+   "cost": 4,
+   "traits": [
+    "离子火花",
+    "主唱"
+   ],
+   "aliases": [
+    "龙女",
+    "Shyvana",
+    "龙血武姬",
+    "xiwanuo"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "429",
+   "chessId": 919102
+  },
+  {
+   "id": "Yuumi",
+   "name": "悠米",
+   "cost": 4,
+   "traits": [
+    "大触打击乐",
+    "安可"
+   ],
+   "aliases": [
+    "猫咪",
+    "Yuumi",
+    "魔法猫咪",
+    "youmi"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "441",
+   "chessId": 919350
+  },
+  {
+   "id": "Alune",
+   "name": "拉露恩",
+   "cost": 4,
+   "traits": [
+    "心之钢",
+    "天才",
+    "经纪人"
+   ],
+   "aliases": [
+    "妹妹",
+    "Alune",
+    "laluen"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "达到7级后，4个不同的【心之钢】或【天才】弈子。",
+   "slots": 1,
+   "tftCode": "3ee",
+   "chessId": 919955
+  },
+  {
+   "id": "Graves",
+   "name": "格雷福斯",
+   "cost": 4,
+   "traits": [
+    "海之歌",
+    "非主流"
+   ],
+   "aliases": [
+    "男枪",
+    "刘备",
+    "Graves",
+    "法外狂徒",
+    "geleifusi"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "449",
+   "chessId": 919104
+  },
+  {
+   "id": "Mel",
+   "name": "梅尔",
+   "cost": 4,
+   "traits": [
+    "R&B",
+    "法师"
+   ],
+   "aliases": [
+    "Mel",
+    "流光镜影",
+    "pinyin"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "419",
+   "chessId": 919800
+  },
+  {
+   "id": "Yone",
+   "name": "永恩",
+   "cost": 4,
+   "traits": [
+    "心之钢",
+    "舞者"
+   ],
+   "aliases": [
+    "Yone",
+    "封魔剑魂",
+    "yongen"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "43e",
+   "chessId": 919777
+  },
+  {
+   "id": "Locke",
+   "name": "洛克",
+   "cost": 4,
+   "traits": [
+    "摇滚恶魔",
+    "迅击鼓手"
+   ],
+   "aliases": [
+    "luoke",
+    "Locke"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "414",
+   "chessId": 919805
+  },
+  {
+   "id": "Jhin",
+   "name": "烬",
+   "cost": 4,
+   "traits": [
+    "古典乐",
+    "安可"
+   ],
+   "aliases": [
+    "Jhin",
+    "戏命师",
+    "jin"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "408",
+   "chessId": 919202
+  },
+  {
+   "id": "Garen",
+   "name": "盖伦",
+   "cost": 4,
+   "traits": [
+    "合成器浪潮",
+    "编舞师"
+   ],
+   "aliases": [
+    "大宝剑",
+    "Garen",
+    "德玛西亚之力",
+    "gailun"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "401",
+   "chessId": 919086
+  },
+  {
+   "id": "Yorick",
+   "name": "约里克",
+   "cost": 4,
+   "traits": [
+    "五杀乐队",
+    "主宰"
+   ],
+   "aliases": [
+    "掘墓",
+    "Yorick",
+    "牧魂人",
+    "yuelike"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "43f",
+   "chessId": 919083
+  },
+  {
+   "id": "Leona",
+   "name": "蕾欧娜",
+   "cost": 4,
+   "traits": [
+    "K/DA",
+    "护卫",
+    "经纪人"
+   ],
+   "aliases": [
+    "女坦",
+    "日女",
+    "Leona",
+    "曙光女神",
+    "leiouna"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "412",
+   "chessId": 919089
+  },
+  {
+   "id": "Alistar",
+   "name": "阿利斯塔",
+   "cost": 4,
+   "traits": [
+    "乡村音乐"
+   ],
+   "aliases": [
+    "牛头",
+    "牛头人",
+    "牛牛",
+    "Alistar",
+    "牛头酋长",
+    "alisita"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "达到7级后，1件【锁子甲】配备给1个术师或射手弈子。",
+   "slots": 1,
+   "tftCode": "3ed",
+   "chessId": 919012
+  },
+  {
+   "id": "Ahri",
+   "name": "阿狸",
+   "cost": 4,
+   "traits": [
+    "K/DA",
+    "编舞师"
+   ],
+   "aliases": [
+    "狐狸",
+    "Ahri",
+    "九尾妖狐",
+    "ali"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "3e9",
+   "chessId": 919103
+  },
+  {
+   "id": "Aurora",
+   "name": "阿萝拉",
+   "cost": 4,
+   "traits": [
+    "离子火花",
+    "非主流"
+   ],
+   "aliases": [
+    "兔子",
+    "阿罗拉",
+    "Aurora",
+    "双界灵兔",
+    "ailuola"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "3f3",
+   "chessId": 919893
+  },
+  {
+   "id": "Xayah",
+   "name": "霞",
+   "cost": 4,
+   "traits": [
+    "国风",
+    "音乐制作人"
+   ],
+   "aliases": [
+    "Xayah",
+    "逆羽",
+    "xia"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "43c",
+   "chessId": 919498
+  },
+  {
+   "id": "NunuAndWillump",
+   "name": "努努和威朗普",
+   "cost": 5,
+   "traits": [
+    "迪斯科",
+    "主唱"
+   ],
+   "aliases": [
+    "努努",
+    "雪人",
+    "Nunu",
+    "雪原双子",
+    "nunuheweilangpu",
+    "Nunu & Willump"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "41e",
+   "chessId": 919020
+  },
+  {
+   "id": "MissFortune",
+   "name": "厄运小姐",
+   "cost": 5,
+   "traits": [
+    "8比特音乐",
+    "音乐制作人"
+   ],
+   "aliases": [
+    "女枪",
+    "好运姐",
+    "赏金",
+    "MissFortune",
+    "赏金猎人",
+    "eyunxiaojie",
+    "Miss Fortune"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "41a",
+   "chessId": 919021
+  },
+  {
+   "id": "Nidalee",
+   "name": "奈德丽",
+   "cost": 5,
+   "traits": [
+    "马里亚奇",
+    "编舞师"
+   ],
+   "aliases": [
+    "豹女",
+    "豹子",
+    "Nidalee",
+    "狂野女猎手",
+    "naideli"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "41d",
+   "chessId": 919076
+  },
+  {
+   "id": "TwistedFate",
+   "name": "崔斯特",
+   "cost": 5,
+   "traits": [
+    "探戈",
+    "花式射手"
+   ],
+   "aliases": [
+    "卡牌",
+    "TwistedFate",
+    "卡牌大师",
+    "cuisite",
+    "Twisted Fate"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "435",
+   "chessId": 919004
+  },
+  {
+   "id": "Teemo",
+   "name": "提莫",
+   "cost": 5,
+   "traits": [
+    "高能流行",
+    "气氛大王"
+   ],
+   "aliases": [
+    "蘑菇",
+    "Teemo",
+    "迅捷斥候",
+    "timo"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "收集900 来自【高能流行】的【热度】。",
+   "slots": 1,
+   "tftCode": "431",
+   "chessId": 919017
+  },
+  {
+   "id": "Zeri",
+   "name": "泽丽",
+   "cost": 5,
+   "traits": [
+    "迅击鼓手",
+    "哥特"
+   ],
+   "aliases": [
+    "Zeri",
+    "祖安花火",
+    "zeli"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "443",
+   "chessId": 919221
+  },
+  {
+   "id": "Rell",
+   "name": "芮尔",
+   "cost": 5,
+   "traits": [
+    "R&B",
+    "节奏大师"
+   ],
+   "aliases": [
+    "Rell",
+    "镕铁少女",
+    "ruier"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "422",
+   "chessId": 919526
+  },
+  {
+   "id": "DrMundo",
+   "name": "蒙多医生",
+   "cost": 5,
+   "traits": [
+    "经纪人",
+    "唱片大亨"
+   ],
+   "aliases": [
+    "蒙多",
+    "DrMundo",
+    "祖安狂人",
+    "mengduoyisheng",
+    "Dr. Mundo"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "3fb",
+   "chessId": 919036
+  },
+  {
+   "id": "Vi",
+   "name": "蔚",
+   "cost": 5,
+   "traits": [
+    "电子舞曲",
+    "主宰"
+   ],
+   "aliases": [
+    "楚雨荨",
+    "Vi",
+    "皮城执法官",
+    "wei"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "438",
+   "chessId": 919254
+  },
+  {
+   "id": "Kobuko",
+   "name": "可酷伯",
+   "cost": 1,
+   "traits": [
+    "高能流行",
+    "主唱"
+   ],
+   "aliases": [
+    "老头",
+    "老登",
+    "胖猫",
+    "kobuko",
+    "kekubo",
+    "Kobuko"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "2星【吉格斯】携带着1件装备。",
+   "slots": 1,
+   "tftCode": "410",
+   "chessId": 919954
+  },
+  {
+   "id": "Galio",
+   "name": "加里奥",
+   "cost": 3,
+   "traits": [
+    "爵士乐",
+    "主唱"
+   ],
+   "aliases": [
+    "石像鬼",
+    "faker",
+    "Galio",
+    "正义巨像",
+    "jialiao"
+   ],
+   "needUnlock": false,
+   "unlockDesc": "",
+   "slots": 1,
+   "tftCode": "400",
+   "chessId": 919003
+  },
+  {
+   "id": "Yasuo",
+   "name": "亚索",
+   "cost": 4,
+   "traits": [
+    "真实伤害",
+    "舞者"
+   ],
+   "aliases": [
+    "风男",
+    "Yasuo",
+    "疾风剑豪",
+    "yasuo"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "达到7级后，6独特星级总数的【真实伤害】或【舞者】弈子。",
+   "slots": 1,
+   "tftCode": "43d",
+   "chessId": 919157
+  },
+  {
+   "id": "Kayle",
+   "name": "凯尔",
+   "cost": 4,
+   "traits": [
+    "五杀乐队",
+    "迅击鼓手"
+   ],
+   "aliases": [
+    "天使",
+    "Kayle",
+    "正义天使",
+    "kaier"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "达到7级后，4个不同的【五杀乐队】或【迅击鼓手】弈子。",
+   "slots": 1,
+   "tftCode": "40d",
+   "chessId": 919010
+  },
+  {
+   "id": "Wukong",
+   "name": "孙悟空",
+   "cost": 4,
+   "traits": [
+    "国风"
+   ],
+   "aliases": [
+    "猴子",
+    "悟空",
+    "Wukong",
+    "齐天大圣",
+    "sunwukong"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "在登场了【霞】的状态下，友军们造成25000伤害。",
+   "slots": 1,
+   "tftCode": "43b",
+   "chessId": 919062
+  },
+  {
+   "id": "Zac",
+   "name": "扎克",
+   "cost": 4,
+   "traits": [
+    "海之歌",
+    "主宰"
+   ],
+   "aliases": [
+    "Zac",
+    "生化魔人",
+    "zake"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "达到7级后，5个不同的【海之歌】或【主宰】弈子。",
+   "slots": 1,
+   "tftCode": "442",
+   "chessId": 919154
+  },
+  {
+   "id": "Vayne",
+   "name": "薇恩",
+   "cost": 4,
+   "traits": [
+    "摇滚恶魔",
+    "花式射手"
+   ],
+   "aliases": [
+    "VN",
+    "乌兹",
+    "Vayne",
+    "暗夜猎手",
+    "weien"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "达到7级后，5独特星级总数的【摇滚恶魔】或【花式射手】。",
+   "slots": 1,
+   "tftCode": "437",
+   "chessId": 919067
+  },
+  {
+   "id": "Jinx",
+   "name": "金克丝",
+   "cost": 4,
+   "traits": [
+    "离子火花",
+    "音乐制作人"
+   ],
+   "aliases": [
+    "金克斯",
+    "爆爆",
+    "Jinx",
+    "暴走萝莉",
+    "jinkesi"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "达到7级后，3件装备配备在1个【离子火花】或【音乐制作人】弈子身上。",
+   "slots": 1,
+   "tftCode": "409",
+   "chessId": 919222
+  },
+  {
+   "id": "Thresh",
+   "name": "锤石",
+   "cost": 4,
+   "traits": [
+    "古典乐",
+    "主唱"
+   ],
+   "aliases": [
+    "Thresh",
+    "魂锁典狱长",
+    "chuishi"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "敌人因【古典乐】而【沉醉】275秒。",
+   "slots": 1,
+   "tftCode": "432",
+   "chessId": 919412
+  },
+  {
+   "id": "Aphelios",
+   "name": "厄斐琉斯",
+   "cost": 5,
+   "traits": [
+    "心之钢"
+   ],
+   "aliases": [
+    "月男",
+    "亚飞",
+    "琉斯",
+    "刘思",
+    "Aphelios",
+    "残月之肃",
+    "efeiliusi"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "达到8级后，上阵2星【拉露恩】或【永恩】。",
+   "slots": 1,
+   "tftCode": "3f1",
+   "chessId": 919523
+  },
+  {
+   "id": "Taliyah",
+   "name": "塔莉垭",
+   "cost": 5,
+   "traits": [
+    "海之歌",
+    "安可"
+   ],
+   "aliases": [
+    "岩雀",
+    "塔莉亚",
+    "塔莉娅",
+    "Taliyah",
+    "taliya"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "每个费用的1个弈子在开战时位于【海之歌】格子内。",
+   "slots": 1,
+   "tftCode": "42f",
+   "chessId": 919163
+  },
+  {
+   "id": "Vladimir",
+   "name": "弗拉基米尔",
+   "cost": 5,
+   "traits": [
+    "古典乐",
+    "法师"
+   ],
+   "aliases": [
+    "吸血鬼",
+    "Vladimir",
+    "猩红收割者",
+    "fulajimier"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "达到8级后，仅1个弈子处在战场的前两排。",
+   "slots": 1,
+   "tftCode": "43a",
+   "chessId": 919008
+  },
+  {
+   "id": "LeeSin",
+   "name": "李青",
+   "cost": 5,
+   "traits": [
+    "国风"
+   ],
+   "aliases": [
+    "盲僧",
+    "瞎子",
+    "LeeSin",
+    "liqing",
+    "Lee Sin"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "在登场了【霞】的状态下造成40玩家伤害。",
+   "slots": 1,
+   "tftCode": "44f",
+   "chessId": 919064
+  },
+  {
+   "id": "Gwen",
+   "name": "格温",
+   "cost": 5,
+   "traits": [
+    "离子火花",
+    "灵罗吉他"
+   ],
+   "aliases": [
+    "Gwen",
+    "灵罗娃娃",
+    "gewen"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "【离子火花粉丝】热情应援250次。",
+   "slots": 1,
+   "tftCode": "404",
+   "chessId": 919887
+  },
+  {
+   "id": "Pyke",
+   "name": "派克",
+   "cost": 5,
+   "traits": [
+    "摇滚恶魔",
+    "非主流"
+   ],
+   "aliases": [
+    "水鬼",
+    "Pyke",
+    "血港鬼影",
+    "paike"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "达到7级后，战斗结束时拥有85或更多金币。",
+   "slots": 1,
+   "tftCode": "420",
+   "chessId": 919555
+  },
+  {
+   "id": "Mordekaiser",
+   "name": "莫德凯撒",
+   "cost": 5,
+   "traits": [
+    "五杀乐队"
+   ],
+   "aliases": [
+    "铁男",
+    "Mordekaiser",
+    "铁铠冥魂",
+    "modekaisa"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "9独特星级总数的【五杀乐队】。",
+   "slots": 1,
+   "tftCode": "44b",
+   "chessId": 919082
+  },
+  {
+   "id": "Janna",
+   "name": "迦娜",
+   "cost": 5,
+   "traits": [
+    "国风",
+    "天才",
+    "乐风仙子"
+   ],
+   "aliases": [
+    "风女",
+    "Janna",
+    "风暴之怒",
+    "jianuo"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "在登场了【霞】的状态下赚取25利息。",
+   "slots": 1,
+   "tftCode": "406",
+   "chessId": 919040
+  },
+  {
+   "id": "Akali_KDA",
+   "name": "阿卡丽 (K/DA)",
+   "cost": 5,
+   "traits": [
+    "K/DA"
+   ],
+   "aliases": [
+    "阿卡丽",
+    "卡丽",
+    "KDA阿卡丽",
+    "Akali",
+    "AKL",
+    "离群之刺",
+    "akali"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "尚未解锁阿卡丽（真实伤害）时，不同的【K/DA】弈子的总星级达到12星。",
+   "slots": 1,
+   "tftCode": "3ec",
+   "chessId": 919952
+  },
+  {
+   "id": "Akali_TrueDamage",
+   "name": "阿卡丽 (真实伤害)",
+   "cost": 5,
+   "traits": [
+    "真实伤害",
+    "说唱女王"
+   ],
+   "aliases": [
+    "阿卡丽",
+    "卡丽",
+    "真伤阿卡丽",
+    "Akali",
+    "AKL",
+    "离群之刺",
+    "akali"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "赚取320 来自【真实伤害】的【珠光贵气】，且未解锁【阿卡丽(K/DA)】。",
+   "slots": 1,
+   "tftCode": "3ea",
+   "chessId": 919953
+  },
+  {
+   "id": "Smeech",
+   "name": "史密奇",
+   "cost": 7,
+   "traits": [
+    "爵士乐",
+    "舞者"
+   ],
+   "aliases": [
+    "shimiqi",
+    "Smeech"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "达到9级后，激活9个及以上的非单人羁绊。",
+   "slots": 1,
+   "tftCode": "42a",
+   "chessId": 919958
+  },
+  {
+   "id": "Sona",
+   "name": "娑娜",
+   "cost": 7,
+   "traits": [
+    "音乐总监",
+    "合奏"
+   ],
+   "aliases": [
+    "琴女",
+    "Sona",
+    "琴瑟仙女",
+    "suona"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "达到10级后，【合奏】弈子在玩家对战期间【灵光一闪】20次。",
+   "slots": 1,
+   "tftCode": "42c",
+   "chessId": 919037
+  },
+  {
+   "id": "Rakan",
+   "name": "洛",
+   "cost": 7,
+   "traits": [
+    "幻翎BOYS",
+    "编舞师"
+   ],
+   "aliases": [
+    "Rakan",
+    "幻翎",
+    "luo"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "达到8级后，连续获胜4场，并连续落败3场。",
+   "slots": 1,
+   "tftCode": "448",
+   "chessId": 919497
+  },
+  {
+   "id": "BaronNashor",
+   "name": "纳什男爵",
+   "cost": 7,
+   "traits": [
+    "一只怪乐团"
+   ],
+   "aliases": [
+    "大龙",
+    "男爵",
+    "BaronNashor",
+    "nashinanjue",
+    "Baron Nashor"
+   ],
+   "needUnlock": true,
+   "unlockDesc": "集齐男爵乐团的5名成员，并使用你最强大的那个【玛尔扎哈】造成60000伤害。",
+   "slots": 2,
+   "tftCode": "3f5",
+   "chessId": 919981
+  }
+ ],
+ "traits": [
+  {
+   "name": "电子舞曲",
+   "breakpoints": [
+    2
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "R&B",
+   "breakpoints": [
+    1,
+    2
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "国风",
+   "breakpoints": [
+    2,
+    3,
+    4
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "爵士乐",
+   "breakpoints": [
+    2,
+    3,
+    4
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "高能流行",
+   "breakpoints": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "大触打击乐",
+   "breakpoints": [
+    2,
+    3,
+    4
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "古典乐",
+   "breakpoints": [
+    2,
+    4,
+    6
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "摇滚恶魔",
+   "breakpoints": [
+    3,
+    4,
+    5,
+    7
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "真实伤害",
+   "breakpoints": [
+    3,
+    5
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "心之钢",
+   "breakpoints": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "海之歌",
+   "breakpoints": [
+    3,
+    5,
+    7
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "离子火花",
+   "breakpoints": [
+    3,
+    5,
+    7,
+    10
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "K/DA",
+   "breakpoints": [
+    3,
+    5,
+    7,
+    10,
+    13,
+    15,
+    21
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": true
+  },
+  {
+   "name": "五杀乐队",
+   "breakpoints": [
+    3,
+    5,
+    7
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "经纪人",
+   "breakpoints": [
+    2,
+    3,
+    4
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "花式射手",
+   "breakpoints": [
+    2,
+    3,
+    4
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "编舞师",
+   "breakpoints": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "非主流",
+   "breakpoints": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "音乐制作人",
+   "breakpoints": [
+    2,
+    4
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "安可",
+   "breakpoints": [
+    2,
+    4
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "护卫",
+   "breakpoints": [
+    2,
+    4,
+    6
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "舞者",
+   "breakpoints": [
+    2,
+    4,
+    6
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "法师",
+   "breakpoints": [
+    2,
+    4,
+    6
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "主唱",
+   "breakpoints": [
+    2,
+    4,
+    6
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "主宰",
+   "breakpoints": [
+    2,
+    4,
+    6
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "合奏",
+   "breakpoints": [
+    3,
+    5
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "神秘乐器",
+   "breakpoints": [],
+   "isUnique": false,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "迅击鼓手",
+   "breakpoints": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "天才",
+   "breakpoints": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "isUnique": false,
+   "isExcludedFromSmeech": false,
+   "isStarTrait": false
+  },
+  {
+   "name": "8比特音乐",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "唱片大亨",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "迪斯科",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "独立音乐人",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "乐风仙子",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "哥特",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "一只怪乐团",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "合成器浪潮",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "说唱女王",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "节奏大师",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "马里亚奇",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "气氛大王",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "EMO",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "探戈",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "乡村音乐",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "灵罗吉他",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "音乐总监",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "作曲家",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  },
+  {
+   "name": "幻翎BOYS",
+   "breakpoints": [
+    1
+   ],
+   "isUnique": true,
+   "isExcludedFromSmeech": true,
+   "isStarTrait": false
+  }
+ ],
+ "ensemble": {
+  "pool": [
+   "塔里克",
+   "纳尔",
+   "凯南",
+   "瑟提",
+   "凯隐",
+   "莉莉娅",
+   "卡特琳娜",
+   "伊莉丝",
+   "韦鲁斯",
+   "佐伊",
+   "芸阿娜",
+   "卡蜜尔",
+   "伊泽瑞尔",
+   "内瑟斯",
+   "卡尔萨斯",
+   "古拉加斯",
+   "烈娜塔·戈拉斯克",
+   "拉克丝",
+   "雷克顿",
+   "俄洛伊",
+   "奇亚娜",
+   "赛娜",
+   "提伯斯",
+   "巴德",
+   "伊芙琳",
+   "布隆",
+   "阿木木",
+   "玛尔扎哈",
+   "辛德拉",
+   "德莱文",
+   "贝蕾亚",
+   "奎桑提",
+   "加里奥",
+   "希瓦娜",
+   "悠米",
+   "阿萝拉",
+   "格雷福斯",
+   "烬",
+   "霞",
+   "洛克",
+   "金克丝",
+   "梅尔",
+   "盖伦",
+   "阿狸",
+   "约里克",
+   "永恩",
+   "薇恩",
+   "蒙多医生",
+   "崔斯特",
+   "努努和威朗普",
+   "弗拉基米尔",
+   "芮尔",
+   "蔚",
+   "泽丽",
+   "厄运小姐"
+  ],
+  "lineups": [
+   {
+    "id": 1,
+    "label": "组合 1",
+    "units": [
+     "塔里克",
+     "卡蜜尔",
+     "伊泽瑞尔",
+     "赛娜",
+     "提伯斯",
+     "蒙多医生"
+    ]
+   },
+   {
+    "id": 2,
+    "label": "组合 2",
+    "units": [
+     "纳尔",
+     "卡蜜尔",
+     "内瑟斯",
+     "希瓦娜",
+     "悠米"
+    ]
+   },
+   {
+    "id": 3,
+    "label": "组合 3",
+    "units": [
+     "凯南",
+     "瑟提",
+     "卡尔萨斯",
+     "巴德",
+     "伊芙琳",
+     "崔斯特"
+    ]
+   },
+   {
+    "id": 4,
+    "label": "组合 4",
+    "units": [
+     "莉莉娅",
+     "卡尔萨斯",
+     "卡蜜尔",
+     "布隆",
+     "阿萝拉"
+    ]
+   },
+   {
+    "id": 5,
+    "label": "组合 5",
+    "units": [
+     "凯隐",
+     "塔里克",
+     "烈娜塔·戈拉斯克",
+     "巴德",
+     "希瓦娜"
+    ]
+   },
+   {
+    "id": 6,
+    "label": "组合 6",
+    "units": [
+     "凯南",
+     "纳尔",
+     "古拉加斯",
+     "阿木木",
+     "阿萝拉"
+    ]
+   },
+   {
+    "id": 7,
+    "label": "组合 7",
+    "units": [
+     "凯隐",
+     "韦鲁斯",
+     "俄洛伊",
+     "卡尔萨斯",
+     "提伯斯",
+     "格雷福斯"
+    ]
+   },
+   {
+    "id": 8,
+    "label": "组合 8",
+    "units": [
+     "凯隐",
+     "伊莉丝",
+     "卡尔萨斯",
+     "玛尔扎哈",
+     "烬"
+    ]
+   },
+   {
+    "id": 9,
+    "label": "组合 9",
+    "units": [
+     "瑟提",
+     "芸阿娜",
+     "奇亚娜",
+     "布隆",
+     "霞"
+    ]
+   },
+   {
+    "id": 10,
+    "label": "组合 10",
+    "units": [
+     "凯南",
+     "纳尔",
+     "烈娜塔·戈拉斯克",
+     "伊泽瑞尔",
+     "伊芙琳",
+     "洛克"
+    ]
+   },
+   {
+    "id": 11,
+    "label": "组合 11",
+    "units": [
+     "凯隐",
+     "芸阿娜",
+     "内瑟斯",
+     "赛娜",
+     "伊芙琳",
+     "努努和威朗普"
+    ]
+   },
+   {
+    "id": 12,
+    "label": "组合 12",
+    "units": [
+     "纳尔",
+     "芸阿娜",
+     "古拉加斯",
+     "奇亚娜",
+     "辛德拉",
+     "弗拉基米尔"
+    ]
+   },
+   {
+    "id": 13,
+    "label": "组合 13",
+    "units": [
+     "韦鲁斯",
+     "佐伊",
+     "内瑟斯",
+     "巴德",
+     "德莱文"
+    ]
+   },
+   {
+    "id": 14,
+    "label": "组合 14",
+    "units": [
+     "纳尔",
+     "伊莉丝",
+     "古拉加斯",
+     "奇亚娜",
+     "伊泽瑞尔",
+     "金克丝"
+    ]
+   },
+   {
+    "id": 15,
+    "label": "组合 15",
+    "units": [
+     "卡特琳娜",
+     "拉克丝",
+     "雷克顿",
+     "奎桑提",
+     "伊芙琳",
+     "芮尔"
+    ]
+   },
+   {
+    "id": 16,
+    "label": "组合 16",
+    "units": [
+     "莉莉娅",
+     "俄洛伊",
+     "烈娜塔·戈拉斯克",
+     "贝蕾亚",
+     "梅尔"
+    ]
+   },
+   {
+    "id": 17,
+    "label": "组合 17",
+    "units": [
+     "卡特琳娜",
+     "佐伊",
+     "古拉加斯",
+     "玛尔扎哈",
+     "盖伦"
+    ]
+   },
+   {
+    "id": 18,
+    "label": "组合 18",
+    "units": [
+     "莉莉娅",
+     "瑟提",
+     "烈娜塔·戈拉斯克",
+     "德莱文",
+     "金克丝",
+     "蔚"
+    ]
+   },
+   {
+    "id": 19,
+    "label": "组合 19",
+    "units": [
+     "莉莉娅",
+     "雷克顿",
+     "伊泽瑞尔",
+     "玛尔扎哈",
+     "金克丝",
+     "泽丽"
+    ]
+   },
+   {
+    "id": 20,
+    "label": "组合 20",
+    "units": [
+     "卡特琳娜",
+     "芸阿娜",
+     "雷克顿",
+     "德莱文",
+     "阿狸"
+    ]
+   },
+   {
+    "id": 21,
+    "label": "组合 21",
+    "units": [
+     "卡特琳娜",
+     "塔里克",
+     "卡尔萨斯",
+     "加里奥",
+     "霞"
+    ]
+   },
+   {
+    "id": 22,
+    "label": "组合 22",
+    "units": [
+     "瑟提",
+     "佐伊",
+     "烈娜塔·戈拉斯克",
+     "赛娜",
+     "提伯斯",
+     "芮尔"
+    ]
+   },
+   {
+    "id": 23,
+    "label": "组合 23",
+    "units": [
+     "芸阿娜",
+     "佐伊",
+     "俄洛伊",
+     "奎桑提",
+     "烬"
+    ]
+   },
+   {
+    "id": 24,
+    "label": "组合 24",
+    "units": [
+     "韦鲁斯",
+     "拉克丝",
+     "雷克顿",
+     "布隆",
+     "盖伦"
+    ]
+   },
+   {
+    "id": 25,
+    "label": "组合 25",
+    "units": [
+     "瑟提",
+     "古拉加斯",
+     "卡尔萨斯",
+     "贝蕾亚",
+     "悠米"
+    ]
+   },
+   {
+    "id": 26,
+    "label": "组合 26",
+    "units": [
+     "莉莉娅",
+     "拉克丝",
+     "奇亚娜",
+     "巴德",
+     "约里克"
+    ]
+   },
+   {
+    "id": 27,
+    "label": "组合 27",
+    "units": [
+     "伊莉丝",
+     "古拉加斯",
+     "烈娜塔·戈拉斯克",
+     "德莱文",
+     "格雷福斯"
+    ]
+   },
+   {
+    "id": 28,
+    "label": "组合 28",
+    "units": [
+     "纳尔",
+     "塔里克",
+     "俄洛伊",
+     "玛尔扎哈",
+     "阿狸"
+    ]
+   },
+   {
+    "id": 29,
+    "label": "组合 29",
+    "units": [
+     "卡特琳娜",
+     "韦鲁斯",
+     "俄洛伊",
+     "赛娜",
+     "提伯斯",
+     "崔斯特"
+    ]
+   },
+   {
+    "id": 30,
+    "label": "组合 30",
+    "units": [
+     "伊莉丝",
+     "佐伊",
+     "内瑟斯",
+     "布隆",
+     "永恩"
+    ]
+   },
+   {
+    "id": 31,
+    "label": "组合 31",
+    "units": [
+     "塔里克",
+     "韦鲁斯",
+     "奇亚娜",
+     "贝蕾亚",
+     "薇恩",
+     "厄运小姐"
+    ]
+   },
+   {
+    "id": 32,
+    "label": "组合 32",
+    "units": [
+     "莉莉娅",
+     "芸阿娜",
+     "伊泽瑞尔",
+     "加里奥",
+     "盖伦"
+    ]
+   },
+   {
+    "id": 33,
+    "label": "组合 33",
+    "units": [
+     "纳尔",
+     "古拉加斯",
+     "雷克顿",
+     "奎桑提",
+     "梅尔"
+    ]
+   },
+   {
+    "id": 34,
+    "label": "组合 34",
+    "units": [
+     "凯南",
+     "卡尔萨斯",
+     "雷克顿",
+     "德莱文",
+     "永恩"
+    ]
+   },
+   {
+    "id": 35,
+    "label": "组合 35",
+    "units": [
+     "瑟提",
+     "韦鲁斯",
+     "内瑟斯",
+     "玛尔扎哈",
+     "阿萝拉"
+    ]
+   },
+   {
+    "id": 36,
+    "label": "组合 36",
+    "units": [
+     "凯南",
+     "佐伊",
+     "拉克丝",
+     "加里奥",
+     "伊芙琳",
+     "蒙多医生"
+    ]
+   },
+   {
+    "id": 37,
+    "label": "组合 37",
+    "units": [
+     "卡特琳娜",
+     "莉莉娅",
+     "卡尔萨斯",
+     "辛德拉",
+     "金克丝",
+     "努努和威朗普"
+    ]
+   },
+   {
+    "id": 38,
+    "label": "组合 38",
+    "units": [
+     "凯隐",
+     "雷克顿",
+     "烈娜塔·戈拉斯克",
+     "布隆",
+     "伊芙琳",
+     "蒙多医生"
+    ]
+   },
+   {
+    "id": 39,
+    "label": "组合 39",
+    "units": [
+     "佐伊",
+     "俄洛伊",
+     "卡蜜尔",
+     "巴德",
+     "霞"
+    ]
+   },
+   {
+    "id": 40,
+    "label": "组合 40",
+    "units": [
+     "伊莉丝",
+     "卡尔萨斯",
+     "奇亚娜",
+     "奎桑提",
+     "阿狸"
+    ]
+   }
+  ],
+  "min": 3
+ }
+}
